@@ -341,6 +341,7 @@ REGISTER_IN_PLUGIN("in_unix_socket")
 REGISTER_IN_PLUGIN("in_mqtt")
 REGISTER_IN_PLUGIN("in_lib")
 REGISTER_IN_PLUGIN("in_forward")
+REGISTER_IN_PLUGIN("in_forward_compat")
 REGISTER_IN_PLUGIN("in_random")
 
 # PROCESSORS
